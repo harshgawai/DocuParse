@@ -1,0 +1,10 @@
+streamlit
+easyocr
+sqlalchemy
+pydantic
+pandas
+opencv-python
+watchdog
+pymupdf
+python-docx
+numpy
